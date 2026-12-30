@@ -1,0 +1,26 @@
+id,formula,tier,previous_status,current_status,source_page,source_marker,notes
+BC-106,RaSe,T2,unconfirmed,detected_or_metastable,2,‡,Source reports 1969 XRD evidence; classified blue.
+BC-134,PdSe,T2,detected_or_metastable,isolable,2,‡,Source reports a stable ambient-pressure phase; classified light green.
+BC-159,CTe,T2,detected_or_metastable,unconfirmed,3,‡,"Source regards free binary CTe as unconfirmed, distinct from ligand-containing complexes."
+BC-229,RhP,T3,unconfirmed,detected_or_metastable,3,‡,Source cites laser-induced fluorescence evidence.
+BC-233,IrP,T3,unconfirmed,detected_or_metastable,3,‡,Source cites laser-induced fluorescence evidence.
+BC-235,IrSb,T3,isolable,detected_or_metastable,3,‡,Source describes a high-pressure 1:1 phase; classified blue.
+BC-239,AuSb,T3,unconfirmed,detected_or_metastable,3,‡,Source groups this update with KEMS gas-phase evidence or metastable CsCl-type phase reports; individual citations not provided in the PDF.
+BC-258,TlAs,T3,unconfirmed,detected_or_metastable,3,‡,Source groups this update with KEMS gas-phase evidence or metastable CsCl-type phase reports; individual citations not provided in the PDF.
+BC-259,TlSb,T3,unconfirmed,detected_or_metastable,3,‡,Source groups this update with KEMS gas-phase evidence or metastable CsCl-type phase reports; individual citations not provided in the PDF.
+BC-265,BiAs,T3,unconfirmed,detected_or_metastable,3,‡,Source groups this update with KEMS gas-phase evidence or metastable CsCl-type phase reports; individual citations not provided in the PDF.
+BC-331,PuN,T3,detected_or_metastable,isolable,4,‡,Source aligns classification with PuC under the reported nuclear-fuel classification convention.
+BC-343,BkN,T3,unconfirmed,detected_or_metastable,4,‡,Source cites XRD evidence for Bk monopnictides; classified blue.
+BC-344,BkP,T3,unconfirmed,detected_or_metastable,4,‡,Source cites XRD evidence for Bk monopnictides; classified blue.
+BC-345,BkAs,T3,unconfirmed,detected_or_metastable,4,‡,Source cites XRD evidence for Bk monopnictides; classified blue.
+BC-346,BkSb,T3,unconfirmed,detected_or_metastable,4,‡,Source cites XRD evidence for Bk monopnictides; classified blue.
+BC-347,CfN,T3,unconfirmed,detected_or_metastable,4,‡,Source cites magnetic measurements of Cf monopnictides; classified blue.
+BC-349,CfAs,T3,unconfirmed,detected_or_metastable,4,‡,Source cites magnetic measurements of Cf monopnictides; classified blue.
+BC-350,CfSb,T3,unconfirmed,detected_or_metastable,4,‡,Source cites magnetic measurements of Cf monopnictides; classified blue.
+BC-397,SnSi,T4,unconfirmed,detected_or_metastable,5,‡,Source cites gas-phase mass spectrometry and/or matrix spectroscopy.
+BC-399,PbSi,T4,unconfirmed,detected_or_metastable,5,‡,Source cites gas-phase mass spectrometry and/or matrix spectroscopy.
+BC-400,PoC,T4,detected_or_metastable,unconfirmed,5,‡,Source regards experimental evidence as unconfirmed.
+BC-409,NpSi,T4,unconfirmed,detected_or_metastable,5,‡,Source cites 2003 XRD evidence.
+BC-431,CrGa,T5,isolable,detected_or_metastable,5,‡,Source identifies a narrow high-temperature phase range; classified blue.
+BC-487,BiGa,T5,unconfirmed,detected_or_metastable,6,‡,Source cites 1972 KEMS evidence.
+BC-489,BiTl,T5,unconfirmed,detected_or_metastable,6,‡,Source cites 1972 KEMS evidence.
